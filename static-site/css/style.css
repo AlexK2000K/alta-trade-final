@@ -685,3 +685,9 @@ body { -webkit-font-smoothing: antialiased; }
 .cat-link:hover { box-shadow: 0 6px 18px rgba(15,45,82,0.12); }
 .pd-alert { margin: 0.75rem 0 0; padding: 0.6rem 0.8rem; border: 1px solid #f2c94c; background: #fff8e1; color: #6b4e00; border-radius: 0.5rem; font-size: 0.9rem; font-weight: 600; }
 .pd-photo .pd-alert { text-align: center; }
+
+/* ===== catalog stage 3 ===== */
+.pd-thumbs { display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-top: 0.75rem; }
+.pd-thumbs a { display: block; width: 72px; height: 72px; border: 1px solid #e5e7eb; border-radius: 0.5rem; background: #fff; overflow: hidden; }
+.pd-thumbs img { width: 100%; height: 100%; max-height: none; object-fit: contain; padding: 0.2rem; }
+.pd-thumbs a:hover { border-color: var(--navy-600); }
