@@ -636,3 +636,52 @@ body { -webkit-font-smoothing: antialiased; }
   .model-group.with-fig .model-group-body { grid-template-columns: 1fr; gap: 0.75rem; }
   .group-fig img { width: 160px; height: 160px; }
 }
+
+/* ===== catalog ===== */
+.crumbs { font-size: 0.85rem; color: #6b7280; }
+.crumbs a { color: var(--navy-600); }
+.chip-nav { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.5rem 0 1.75rem; }
+.chip-link { font-size: 0.85rem; padding: 0.35rem 0.8rem; border: 1px solid #dbe4ee; border-radius: 9999px; color: #1e4a7c; background: #fff; }
+.chip-link span { color: #6b7280; margin-left: 0.25rem; }
+.chip-link:hover { border-color: var(--navy-600); }
+.cat-section { margin-bottom: 2.5rem; scroll-margin-top: 80px; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
+.cat-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #e5e7eb; border-radius: 0.625rem; overflow: hidden; transition: box-shadow 0.2s, border-color 0.2s; }
+.cat-card:hover { box-shadow: 0 6px 18px rgba(15,45,82,0.12); border-color: #c7d5e6; }
+.cat-img { display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; background: #fff; border-bottom: 1px solid #f0f2f5; }
+.cat-img img { width: 100%; height: 100%; object-fit: contain; padding: 0.5rem; }
+.noimg { font-size: 0.8rem; color: #9ca3af; }
+.cat-body { display: flex; flex-direction: column; flex: 1; padding: 0.75rem 0.9rem 0.9rem; }
+.cat-model { font-weight: 600; color: #111827; font-size: 0.98rem; word-break: break-word; }
+.cat-type { font-size: 0.78rem; color: #6b7280; margin: 0.15rem 0 0.35rem; }
+.cat-specs { font-size: 0.8rem; color: #1e4a7c; flex: 1; }
+.pd-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 2.5rem; align-items: start; margin: 1rem 0 2rem; }
+.pd-photo { background: #fff; border: 1px solid #e5e7eb; border-radius: 0.75rem; padding: 1rem; }
+.pd-photo img { width: 100%; height: auto; max-height: 460px; object-fit: contain; display: block; margin: 0 auto; }
+.pd-cap { font-size: 0.72rem; color: #9ca3af; margin-top: 0.5rem; text-align: center; }
+.pd-title { font-size: 2rem; margin: 0.25rem 0 0.25rem; word-break: break-word; }
+.pd-sub { font-size: 0.85rem; color: #6b7280; margin-bottom: 0.9rem; }
+.pd-desc { color: #374151; margin-bottom: 1rem; }
+.pd-meta { display: grid; grid-template-columns: auto 1fr; gap: 0.25rem 1rem; font-size: 0.9rem; margin-bottom: 1.25rem; }
+.pd-meta dt { color: #6b7280; }
+.pd-meta dd { color: #111827; }
+.pd-h2 { font-size: 1.25rem; margin: 1.5rem 0 0.75rem; }
+.pd-table-wrap { overflow-x: auto; }
+.pd-table { width: 100%; max-width: 820px; border-collapse: collapse; font-size: 0.9rem; }
+.pd-table th, .pd-table td { text-align: left; padding: 0.5rem 0.75rem; border-bottom: 1px solid #eef0f3; vertical-align: top; }
+.pd-table th { width: 40%; color: #4b5563; font-weight: 500; background: #fafbfc; }
+.pd-notes { padding-left: 1.2rem; color: #374151; font-size: 0.9rem; }
+.callout-card { display: flex; justify-content: space-between; align-items: center; gap: 1rem; background: #fff; border: 1px solid #dbe4ee; border-left: 4px solid var(--navy-600); border-radius: 0.75rem; padding: 1.25rem 1.5rem; }
+.callout-card strong { display: block; color: #111827; font-size: 1.1rem; margin: 0.2rem 0; }
+.callout-card:hover { box-shadow: 0 6px 18px rgba(15,45,82,0.12); }
+@media (max-width: 800px) { .pd-grid { grid-template-columns: 1fr; gap: 1.25rem; } .pd-title { font-size: 1.6rem; } .callout-card { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 420px) { .cat-grid { grid-template-columns: 1fr 1fr; gap: 0.6rem; } .cat-body { padding: 0.6rem; } }
+
+/* ===== catalog stage 2 ===== */
+.cat-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 0.75rem; }
+.cat-link { display: flex; flex-direction: column; gap: 0.2rem; background: #fff; border: 1px solid #dbe4ee; border-left: 4px solid var(--navy-600); border-radius: 0.625rem; padding: 0.9rem 1rem; }
+.cat-link strong { color: #111827; font-size: 1rem; }
+.cat-link span { color: #6b7280; font-size: 0.85rem; }
+.cat-link:hover { box-shadow: 0 6px 18px rgba(15,45,82,0.12); }
+.pd-alert { margin: 0.75rem 0 0; padding: 0.6rem 0.8rem; border: 1px solid #f2c94c; background: #fff8e1; color: #6b4e00; border-radius: 0.5rem; font-size: 0.9rem; font-weight: 600; }
+.pd-photo .pd-alert { text-align: center; }
