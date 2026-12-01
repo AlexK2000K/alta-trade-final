@@ -1,0 +1,34 @@
+Options -Indexes
+
+# Correct MIME types for all file types
+AddType text/html .html
+AddType text/css .css
+AddType application/javascript .js
+AddType image/png .png
+AddType image/jpeg .jpg .jpeg
+AddType image/svg+xml .svg
+AddType application/pdf .pdf
+
+# Allow PDF files to be downloaded
+<FilesMatch "\.pdf$">
+  Header set Content-Disposition "attachment"
+  Header set Content-Type "application/pdf"
+</FilesMatch>
+
+# Cache settings
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
+
+# Default document
+DirectoryIndex index.html
+
+# Enable rewrite engine (needed on some hosts)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+</IfModule>
